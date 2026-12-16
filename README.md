@@ -8,6 +8,8 @@ Before that I was Curriculum Lead for Mobile at Coding Dojo, where I led the mov
 
 ### Start here
 
+- **[guarded-mcp](https://github.com/jmh3434/guarded-mcp)** - an MCP server that lets an AI agent look things up freely, but makes it show a preview before it changes anything
+- **[check-the-ai](https://github.com/jmh3434/check-the-ai)** - five short Python lessons where the AI's code looks right but isn't, with teacher notes
 - **[java-precourse](https://github.com/jmh3434/java-precourse)** - 16 lessons I wrote for students about to start iOS and Android development, with examples you can run
 
 ### What I work with
